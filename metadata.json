@@ -1,0 +1,7 @@
+{
+  "name": "aXet.flows New Starter AI Buddy",
+  "description": "An agentic AI onboarding assistant for NTT DATA, built on the aXet.flows 7-layer architecture. It helps new starters navigate policies, training, and IT tickets using a warm, human-buddy persona.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
